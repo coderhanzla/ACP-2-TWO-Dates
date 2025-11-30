@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Result</title>
+</head>
+<body>
+    <main class="card">
+        <h1>Result</h1>
+        <p class="muted">Difference between the selected dates:</p>
+    
+    
+        <div class="result-box">
+            <p><strong>Date 1:</strong> {{ date1 }}</p>
+            <p><strong>Date 2:</strong> {{ date2 }}</p>
+            <p><strong>Total Days Difference:</strong> {{ diff }} days</p>
+        </div>
+    
+    
+        <a class="link" href="/">Calculate Again</a>
+    </main>
+</body>
+</html>

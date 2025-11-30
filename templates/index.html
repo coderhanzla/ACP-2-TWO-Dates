@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Date Difference Calculator</title>
+</head>
+<body>
+    <main class="card">
+    <h1>Date Difference Calculator</h1>
+    <p class="muted">Enter two dates to find the number of days between them.</p>
+    
+    
+    <form action="/calculate" method="post" class="form">
+        <label for="date1">First Date</label>
+        <input id="date1" name="date1" type="date" required>
+    
+    
+        <label for="date2">Second Date</label>
+        <input id="date2" name="date2" type="date" required>
+    
+    
+        <button type="submit">Calculate</button>
+    </form>
+    </main>
+</body>
+</html>
